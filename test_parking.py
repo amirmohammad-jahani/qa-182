@@ -17,3 +17,10 @@ def test_is_valid():
     assert is_valid_code("12345678912345") == False
     assert is_valid_code("") == False
     assert is_valid_code(" ") == False
+    
+
+def test_member_discount():
+    assert member_discount(6) == 10
+    assert member_discount(5) == 0
+    assert member_discount(3) == 0
+    assert member_discount(11) == 10
