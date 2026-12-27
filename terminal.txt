@@ -1,0 +1,430 @@
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder    
+$ git clone https://github.com/amirmohammad-jahani/qa-182.git
+Cloning into 'qa-182'...
+warning: You appear to have cloned an empty 
+repository.
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder
+$ git init 
+Initialized empty Git repository in C:/Users/S6-2/Desktop/New folder/.git/
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder (master)
+$ git remote add origin https://github.com/amirmohammad-jahani/qa-182.git
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder (master)
+$ git switch -M main
+error: unknown switch `M'
+usage: git switch [<options>] [<branch>]
+
+    -c, --[no-]create <branch>
+                          create and switch 
+to a new branch
+    -C, --[no-]force-create <branch>        
+                          create/reset and switch to a branch
+    --[no-]guess          second guess 'git 
+switch <no-such-branch>'
+    --[no-]discard-changes
+                          throw away local modifications
+    -q, --[no-]quiet      suppress progress 
+reporting
+    --[no-]recurse-submodules[=<checkout>]  
+                          control recursive 
+updating of submodules
+    --[no-]progress       force progress reporting
+    -m, --[no-]merge      perform a 3-way merge with the new branch
+    --[no-]conflict <style>
+                          conflict style (merge, diff3, or zdiff3)
+    -d, --[no-]detach     detach HEAD at named commit
+    -t, --[no-]track[=(direct|inherit)]     
+                          set branch tracking configuration
+    -f, --[no-]force      force checkout (throw away local modifications)
+    --[no-]orphan <new-branch>
+                          new unborn branch
+    --[no-]overwrite-ignore
+                          update ignored files (default)
+    --[no-]ignore-other-worktrees
+                          do not check if another worktree is using this branch
+
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder (master)
+$ git brnch -M main
+git: 'brnch' is not a git command. See 'git --help'.
+
+The most similar command is
+        branch
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder (master)
+$ git branch -M main
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder (main)
+$ git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        qa-182/
+
+nothing added to commit but untracked files present (use "git add" to track)    
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder (main)
+$ git add .
+error: 'qa-182/' does not have a commit checked out
+error: unable to index file 'qa-182/'
+fatal: adding files failed
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder (main)
+$ cd qa-182/
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git status
+On branch main
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git remote -v
+origin  https://github.com/amirmohammad-jahani/qa-182.git (fetch)
+origin  https://github.com/amirmohammad-jahani/qa-182.git (push)
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ pip intall pytest
+ERROR: unknown command "intall" - maybe you meant "install"
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ python -m pip install pytest
+Collecting pytest
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting colorama>=0.4 (from pytest)
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting iniconfig>=2 (from pytest)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Requirement already satisfied: packaging>=24 in C:\Users\S6-2\AppData\Local\Programs\Python\Python314\Lib\site-packages (from pytest) (26.2)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting pygments>=2.15 (from pytest)
+  Downloading pygments-2.21.1-py3-none-any.whl.metadata (2.5 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading pygments-2.21.1-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 186.9 kB/s  0:00:07      
+Installing collected packages: pygments, pluggy, iniconfig, colorama, pytest
+Successfully installed colorama-0.4.6 iniconfig-2.3.1 pluggy-1.7.0 pygments-2.21.1 pytest-9.2.0
+
+[notice] A new release of pip is available: 26.1.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git config --local user.name "Jahani"
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git config --local user.email "Jahani@gmail.com"
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git status
+On branch main
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git remote -v
+origin  https://github.com/amirmohammad-jahani/qa-182.git (fetch)
+origin  https://github.com/amirmohammad-jahani/qa-182.git (push)
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ touch README.md
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git add .
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git commit -m "initial commit"
+[main (root-commit) ba24b70] initial commit
+ 1 file changed, 3 insertions(+)
+ create mode 100644 README.md
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git status
+On branch main
+Your branch is based on 'origin/main', but the upstream is gone.
+  (use "git branch --unset-upstream" to fixup)
+
+nothing to commit, working tree clean
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 273 bytes | 136.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/amirmohammad-jahani/qa-182.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git switch -c feature/182-tests
+Switched to a new branch 'feature/182-tests'
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ touch parking.py
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git add . 
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git commit -m "add file parking.py"
+[main 6b09406] add file parking.py
+ 1 file changed, 25 insertions(+)
+ create mode 100644 parking.py
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git switch feature/182-tests 
+Switched to branch 'feature/182-tests'
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ touch test_parking.py
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git add . 
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git commit -m "add file test_parking"
+[feature/182-tests cf6c8cd] add file test_parking
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 test_parking.py
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git switch main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git switch feature/182-tests 
+Switched to branch 'feature/182-tests'
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ touch parking.py
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git add .
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git commit -m "add file parking"
+[feature/182-tests 712e3d8] add file parking
+ 1 file changed, 25 insertions(+)
+ create mode 100644 parking.py
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git switch main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git switch feature/182-tests 
+Switched to branch 'feature/182-tests'
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ pytest
+============================= test session starts =============================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-2\Desktop\New folder\qa-182
+collected 2 items
+
+test_parking.py FF                                                       [100%]
+
+================================== FAILURES =================================== 
+______________________________ test_parking_fee _______________________________ 
+
+    def test_parking_fee():
+        assert parking_fee(4) == 364  # noemal case
+        assert parking_fee(2) == 0  #boundary
+        assert parking_fee(3) == 182  #boundary
+>       assert parking_fee(6) == 1092  #boundary
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       assert 728 == 1092
+E        +  where 728 = parking_fee(6)
+
+test_parking.py:7: AssertionError
+________________________________ test_is_valid ________________________________ 
+
+    def test_is_valid():
+        assert is_valid_code("12345678") == False
+>       assert is_valid_code("123456789") == True
+E       AssertionError: assert False == True
+E        +  where False = is_valid_code('123456789')
+
+test_parking.py:15: AssertionError
+=========================== short test summary info =========================== 
+FAILED test_parking.py::test_parking_fee - assert 728 == 1092
+FAILED test_parking.py::test_is_valid - AssertionError: assert False == True    
+============================== 2 failed in 0.22s ============================== 
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ pytest
+============================= test session starts =============================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-2\Desktop\New folder\qa-182
+collected 2 items
+
+test_parking.py .F                                                       [100%]
+
+================================== FAILURES =================================== 
+________________________________ test_is_valid ________________________________ 
+
+    def test_is_valid():
+        assert is_valid_code("12345678") == False
+>       assert is_valid_code("123456789") == True
+E       AssertionError: assert False == True
+E        +  where False = is_valid_code('123456789')
+
+test_parking.py:15: AssertionError
+=========================== short test summary info =========================== 
+FAILED test_parking.py::test_is_valid - AssertionError: assert False == True    
+========================= 1 failed, 1 passed in 0.17s ========================= 
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ pytest
+============================= test session starts =============================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-2\Desktop\New folder\qa-182
+collected 2 items                                                               
+
+test_parking.py ..                                                       [100%] 
+
+============================== 2 passed in 0.06s ============================== 
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git add .
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git commit -m "step 3 : 182"
+[feature/182-tests 3140ca4] step 3 : 182
+ 4 files changed, 20 insertions(+), 1 deletion(-)
+ create mode 100644 __pycache__/parking.cpython-314.pyc
+ create mode 100644 __pycache__/test_parking.cpython-314-pytest-9.2.0.pyc       
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git add test_parking.py 
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ pytest
+============================= test session starts =============================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-2\Desktop\New folder\qa-182
+collected 3 items
+
+test_parking.py ..F                                                      [100%]
+
+================================== FAILURES =================================== 
+____________________________ test_member_discount _____________________________ 
+
+    def test_member_discount():
+>       assert member_discount(6) == 10
+               ^^^^^^^^^^^^^^^
+E       NameError: name 'member_discount' is not defined
+
+test_parking.py:23: NameError
+=========================== short test summary info =========================== 
+FAILED test_parking.py::test_member_discount - NameError: name 'member_discount' is not defined
+========================= 1 failed, 2 passed in 0.18s ========================= 
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git commit -m "step 4 part 1 TDD (RED) : 182"
+[feature/182-tests 493ead8] step 4 part 1 TDD (RED) : 182
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ pytest
+============================= test session starts =============================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S6-2\Desktop\New folder\qa-182
+collected 3 items
+
+test_parking.py ...                                                      [100%] 
+
+============================== 3 passed in 0.06s ============================== 
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git add .
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git commit -m "step 4 part 2 TDD(GREEN & REFACTOR) : 182"
+[feature/182-tests 5233a38] step 4 part 2 TDD(GREEN & REFACTOR) : 182
+ 3 files changed, 7 insertions(+), 1 deletion(-)
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git add .
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git commit -m "step 5 part 1 :182"
+[feature/182-tests e7feb87] step 5 part 1 :182
+ 1 file changed, 12 insertions(+)
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git add .
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git commit -m "step 5 part 2 :182"
+[feature/182-tests 3adf531] step 5 part 2 :182
+ 2 files changed, 12 insertions(+)
+ create mode 100644 docs/parking_flow.md
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git push -u origin feature/182-tests 
+Enumerating objects: 31, done.
+Counting objects: 100% (31/31), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (27/27), done.
+Writing objects: 100% (29/29), 5.37 KiB | 499.00 KiB/s, done.
+Total 29 (delta 9), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (9/9), done.
+remote:
+remote: Create a pull request for 'feature/182-tests' on GitHub by visiting:    
+remote:      https://github.com/amirmohammad-jahani/qa-182/pull/new/feature/182-tests
+remote:
+To https://github.com/amirmohammad-jahani/qa-182.git
+ * [new branch]      feature/182-tests -> feature/182-tests
+branch 'feature/182-tests' set up to track 'origin/feature/182-tests'.
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git pull
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 900 bytes | 75.00 KiB/s, done.
+From https://github.com/amirmohammad-jahani/qa-182
+   ba24b70..2737948  main       -> origin/main
+Already up to date.
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (feature/182-tests)
+$ git switch main
+Switched to branch 'main'
+Your branch and 'origin/main' have diverged,
+and have 1 and 8 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)        
+
+S6-2@SITE6-2 UCRT64 ~/Desktop/New folder/qa-182 (main)
+$ git pull
+Auto-merging parking.py
+CONFLICT (add/add): Merge conflict in parking.py
+Automatic merge failed; fix conflicts and then commit the result.
