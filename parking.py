@@ -20,6 +20,6 @@ def is_valid_code(code):
     if len(code) > MAX_LEN:
         return False
     
-    if "" in code:
+    if " " in code:
         return False
     return True
