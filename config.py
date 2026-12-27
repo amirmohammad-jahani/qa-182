@@ -1,0 +1,2 @@
+PROMO_PERCENT = 5
+
